@@ -1,0 +1,14 @@
+/home/betancourt/UQ/TallerEstrategias/bin/Debug/net8.0/TallerEstrategias
+/home/betancourt/UQ/TallerEstrategias/bin/Debug/net8.0/TallerEstrategias.deps.json
+/home/betancourt/UQ/TallerEstrategias/bin/Debug/net8.0/TallerEstrategias.runtimeconfig.json
+/home/betancourt/UQ/TallerEstrategias/bin/Debug/net8.0/TallerEstrategias.dll
+/home/betancourt/UQ/TallerEstrategias/bin/Debug/net8.0/TallerEstrategias.pdb
+/home/betancourt/UQ/TallerEstrategias/obj/Debug/net8.0/TallerEstrategias.GeneratedMSBuildEditorConfig.editorconfig
+/home/betancourt/UQ/TallerEstrategias/obj/Debug/net8.0/TallerEstrategias.AssemblyInfoInputs.cache
+/home/betancourt/UQ/TallerEstrategias/obj/Debug/net8.0/TallerEstrategias.AssemblyInfo.cs
+/home/betancourt/UQ/TallerEstrategias/obj/Debug/net8.0/TallerEstrategias.csproj.CoreCompileInputs.cache
+/home/betancourt/UQ/TallerEstrategias/obj/Debug/net8.0/TallerEstrategias.dll
+/home/betancourt/UQ/TallerEstrategias/obj/Debug/net8.0/refint/TallerEstrategias.dll
+/home/betancourt/UQ/TallerEstrategias/obj/Debug/net8.0/TallerEstrategias.pdb
+/home/betancourt/UQ/TallerEstrategias/obj/Debug/net8.0/TallerEstrategias.genruntimeconfig.cache
+/home/betancourt/UQ/TallerEstrategias/obj/Debug/net8.0/ref/TallerEstrategias.dll
