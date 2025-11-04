@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TallerEstrategias")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+61f9e759b49d38b8cde5827c59f2f72d2fcce223")]
 [assembly: System.Reflection.AssemblyProductAttribute("TallerEstrategias")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TallerEstrategias")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

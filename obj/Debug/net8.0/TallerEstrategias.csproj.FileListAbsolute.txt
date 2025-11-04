@@ -12,3 +12,4 @@
 /home/betancourt/UQ/TallerEstrategias/obj/Debug/net8.0/TallerEstrategias.pdb
 /home/betancourt/UQ/TallerEstrategias/obj/Debug/net8.0/TallerEstrategias.genruntimeconfig.cache
 /home/betancourt/UQ/TallerEstrategias/obj/Debug/net8.0/ref/TallerEstrategias.dll
+/home/betancourt/UQ/TallerEstrategias/obj/Debug/net8.0/TallerEstrategias.sourcelink.json

@@ -27,17 +27,18 @@ public class Program
         Divide y venceras  <------------------------------------------------
         */
 
-        /*
-        // Ejemplo de uso del algoritmo Majority Element
-        int[] a = { 2, 2, 1, 1, 1, 2, 2 };
+
+        // uso del algoritmo Majority Element
+        //int[] a = { 2, 2, 1, 1, 1, 2, 2 };
+        int[] a = { 2, 1, 2 };
         int maj = MajorityElement.FindMajority(a);
-        Console.WriteLine(maj); // imprime 2 (o -1 si no hay mayoría)
-        */
+        Console.WriteLine(maj); 
+        
 
         /*
-        // Ejemplo de uso del algoritmo Smaller Elements Count
+        // uso del algoritmo Smaller Elements Count
         int[] array = { 5, 2, 6, 1, 4 };
-        int[] count = SmallerElementsCount.CountSmallerElements(array); // Llama al método para contar
+        int[] count = SmallerElementsCount.CountSmallerElements(array); 
         Console.WriteLine("Arreglo original: " + string.Join(", ", array));
         Console.WriteLine("Conteo de elementos más pequeños a la derecha: " + string.Join(", ", count));
         */
@@ -48,8 +49,8 @@ public class Program
         Voraces  <------------------------------------------------
         */
 
-        /*
-        // Ejemplo de uso del algoritmo de mochila fraccionaria
+        
+        // uso del algoritmo de mochila fraccionaria
         var items = new List<Item>
         {
             new Item(60, 10),
@@ -68,24 +69,25 @@ public class Program
 
         Console.WriteLine($"\nValor máximo obtenido: {maxValue:F2}");
         Console.WriteLine("Fracciones tomadas (en orden por ratio descendente):");
-        // Para mostrar con los ítems ordenados por ratio:
+       
         var itemsSorted = items.OrderByDescending(it => it.Ratio).ToList();
         for (int i = 0; i < itemsSorted.Count; i++)
         {
             Console.WriteLine($"  {itemsSorted[i]} -> fracción: {fractions[i]:F2}");
         }
-        */
+        
 
-        // Ejemplo de uso del algoritmo de árbol de recubrimiento mínimo (Prim)
-        // Definir el número de vértices
-        int V = 5; // Por ejemplo, para un grafo de 5 vértices
+        
+        // uso del algoritmo de árbol de recubrimiento mínimo (Prim) (Kruskal)
+        int V = 5;
 
-        // Crear una instancia de la clase
+   
         ArbolRecubrimientoMinimo arm = new ArbolRecubrimientoMinimo(V);
 
-        // Crear la matriz de adyacencia que representa el grafo
-        // El valor 0 indica que no hay conexión
-        // Los demás valores representan los pesos de las aristas
+        ArbolRecubrimientoMinimoKruskal armKruskal = new ArbolRecubrimientoMinimoKruskal(V);
+
+        // matriz de adyacencia que representa el grafo
+        // 0 indica que no hay conexión
         int[,] grafo = new int[,] {
             { 0, 2, 0, 6, 0 },
             { 2, 0, 3, 8, 5 },
@@ -94,16 +96,19 @@ public class Program
             { 0, 5, 7, 9, 0 }
         };
 
-        // Llamar al algoritmo de Prim
+        // algoritmo de Prim
         arm.AlgoritmoPrim(grafo);
 
+        // algoritmo de Kruskal 
+        armKruskal.AlgoritmoKruskal(grafo);
+        
 
         /*
         Dinamica  <------------------------------------------------
         */
 
-        /*
-        // Ejemplo de uso del algoritmo de camino mínimo en una matriz
+        
+        // uso del algoritmo de camino mínimo en una matriz
         int[,] grid = new int[,]
         {
             { 4, 7, 8, 6, 4 },
@@ -132,15 +137,15 @@ public class Program
             if (i < camino.Count - 1) Console.Write(" -> ");
         }
         Console.WriteLine();
-        */
+        
 
-        /*
-        // Ejemplo de uso del algoritmo de mochila 0-1 con memorización y tabulación
-        int[] valores = { 60, 100, 120 }; // Valores de los objetos
-        int[] pesos = { 10, 20, 30 }; // Pesos de los objetos
-        int capacidad = 50; // Capacidad máxima de la mochila
+    
+        //uso del algoritmo de mochila 0-1 con memorización y tabulación
+        int[] valores = { 60, 100, 120 }; 
+        int[] pesos = { 10, 20, 30 }; 
+        int capacidad = 50; 
 
-        // Crear una instancia de la clase Mochila
+
         //Mochila mochila = new Mochila();
         int resultadoMemorizacion = Mochila_01_memorizacion.Mochila01(valores, pesos, capacidad);
 
@@ -149,7 +154,7 @@ public class Program
         int resultadoTabulacion = Mochila_01_tabulacion.Mochila01(valores, pesos, capacidad);
 
         Console.WriteLine("El valor máximo que se puede obtener (tabulación) es: " + resultadoTabulacion);
-        */
+        
 
 
 

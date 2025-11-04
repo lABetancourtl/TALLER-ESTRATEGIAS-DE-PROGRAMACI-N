@@ -2,8 +2,7 @@ using System;
 
 class SmallerElementsCount
 {
-    // Dado un arreglo nums, devuelve un arreglo counts donde counts[i]
-    // es el número de elementos a la derecha de nums[i] que son menores que nums[i].
+    // es el número de elementos a la derecha  que son menores 
     public static int[] CountSmallerElements(int[] nums)
     {
         if (nums == null) return null;
@@ -26,8 +25,7 @@ class SmallerElementsCount
         Merge(nums, indices, left, mid, right, counts);
     }
 
-    // Merge usando índices. Mantiene el orden por valor y acumula cuántos elementos
-    // más pequeños de la derecha han sido ya colocados (rightCount).
+
     private static void Merge(int[] nums, int[] indices, int left, int mid, int right, int[] counts)
     {
         int n1 = mid - left + 1;
@@ -39,7 +37,7 @@ class SmallerElementsCount
         for (int j = 0; j < n2; j++) rightIdx[j] = indices[mid + 1 + j];
 
         int i1 = 0, j1 = 0, k = left;
-        int rightCount = 0; // cuántos elementos del subarreglo derecho ya se han colocado (son menores)
+        int rightCount = 0; 
 
         while (i1 < n1 && j1 < n2)
         {
